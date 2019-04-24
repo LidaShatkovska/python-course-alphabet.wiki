@@ -1,0 +1,1 @@
+https://telegra.ph/Borotba-z-G%D1%96t-CHastina-druga-04-19-2
