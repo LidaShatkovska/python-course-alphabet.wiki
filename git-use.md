@@ -15,3 +15,4 @@ git pull upstream <branch_name>
 
 ## start postgres
 brew services start postgresql
+brew services stop postgresql
