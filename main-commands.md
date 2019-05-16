@@ -1,3 +1,6 @@
+# delete uncommite file
+git clean -f 
+
 git fetch -ap upstream
 
 ## Go to upstream branch
