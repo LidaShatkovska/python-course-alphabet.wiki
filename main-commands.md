@@ -1,5 +1,8 @@
-# delete uncommite file
+# delete all uncommite file
 git clean -f 
+
+#delete one uncommite file
+git checkout -- pickle_data.txt
 
 git fetch -ap upstream
 
@@ -8,7 +11,7 @@ git checkout -t upstream/dima
 git branch
 
 ## push from upstream branch to private repo
-git push -u origins
+git push -u origin
 
 ## get data from my repo
 git pull
