@@ -22,3 +22,6 @@ git pull upstream <branch_name>
 ## start postgres
 brew services start postgresql
 brew services stop postgresql
+
+##run tests
+python -m unittest -v name.py
