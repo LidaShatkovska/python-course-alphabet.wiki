@@ -1,3 +1,5 @@
+git pull upstream
+
 # delete all uncommite file
 git clean -f 
 
