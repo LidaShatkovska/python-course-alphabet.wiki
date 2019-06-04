@@ -1,4 +1,4 @@
-git pull upstream
+git pull upstream master
 
 # delete all uncommite file
 git clean -f 
